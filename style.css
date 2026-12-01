@@ -1,0 +1,88 @@
+body {
+    background-color: #121212;
+    color: whitesmoke;
+    font-family: Arial;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222222;
+    margin: 0;
+    width: auto;
+    padding: 20px;
+    color: bisque;
+
+}
+
+#head a {
+    font-size: xx-large;
+    color: bisque;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    align-items: center;
+    
+}
+
+.links a {
+    flex-wrap: nowrap;
+    text-decoration: none;
+    color:bisque;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap: 100px;
+    padding: 250px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+    
+}
+
+#about img {
+    border-radius: 60%;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+#skills {
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap: wrap;
+    padding: 250px;
+    gap: 100px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#projects {
+    padding: 250px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#goals {
+    padding: 250px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+ul, ol {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
